@@ -1,0 +1,14 @@
+# Web server & PHP
+fitness_project/uploads/*
+!fitness_project/uploads/.gitkeep
+fitness_project/db/*.sql.bak
+
+# Logs & temp
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local portable runtime & database data
+.tools/
